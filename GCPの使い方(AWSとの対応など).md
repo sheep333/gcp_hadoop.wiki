@@ -4,6 +4,11 @@
 
 # GCS(AmazonS3)
 
+# BigTable(≒DynamoDB)
+- DynamoDBと違ってデータの大きさ制限とかないかも？？
+
+# BigData(Redshift)
+
 # DataProc(MapReduce)
 - cluster-m(master)
 - cluster-n(node)
